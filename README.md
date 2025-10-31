@@ -1,5 +1,4 @@
-# TPE--INF375-L3
-On veur resoudre des equations en dimension 1 avec des fonctions predefinies de python et avec nos propres fonctions
+#On veut resoudre des equations en dimension 1 avec des fonctions predefinies de python et avec nos propres fonctions
 
 from scipy.optimize import bisect, root_scalar  # importation des fonctions predefinies
 
